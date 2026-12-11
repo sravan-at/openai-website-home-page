@@ -1,0 +1,691 @@
+@import url('https://fonts.googleapis.com/css2?family=Inder&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inder", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+
+    background-color: black;
+}
+
+/* Navbar */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    height: 60px;
+    width: 100%;
+    background-color: black;
+    position: fixed;
+
+    .link__openai {
+        text-decoration: none;
+        color: white;
+        font-size: 18px;
+    }
+
+    .navbar__left {
+        display: flex;
+        gap: 30px;
+    }
+
+    .not-fixed__container {
+        display: none;
+    }
+
+    .not-fixed__link {
+        display: flex;
+        gap: 30px;
+
+        .left-navbar__links {
+            text-decoration: none;
+            color: gray;
+            font-size: 14px;
+        }
+
+        .left-navbar__links:hover {
+            color: white;
+        }
+    }
+
+    .navbar__right {
+        display: flex;
+        gap: 30px;
+
+        .login__link {
+            padding: 8px 16px;
+            background-color: #333333;
+            color: white;
+            border-radius: 40px;
+            text-decoration: none;
+        }
+
+        .login__link:hover {
+            background-color: #333333af;
+        }
+
+        .chatgpt__link {
+            padding: 8px 16px;
+            background-color: white;
+            color: #333333;
+            border-radius: 40px;
+            text-decoration: none;
+        }
+
+        .chatgpt__link:hover {
+            background-color: rgba(255, 255, 255, 0.866);
+        }
+    }
+}
+
+@media (min-width:320px) {
+    .navbar {
+        padding: 0 20px;
+    }
+}
+
+@media (min-width:1024px) {
+
+    .navbar {
+        padding: 0 50px;
+    }
+
+    .navbar .not-fixed__container {
+        display: block;
+    }
+}
+
+/* hero */
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+
+    height: 80vh;
+
+    .hero__heading {
+        color: white;
+    }
+
+    #hero__search {
+        resize: none;
+        border-radius: 20px;
+        outline: none;
+        padding: 20px;
+        background-color: #1F1F1F;
+        caret-color: white;
+        color: white;
+        border: none;
+
+        font-family: "Inder", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+    }
+
+    .hero__link--container {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .hero__link {
+        text-decoration: none;
+        color: white;
+        padding: 10px;
+        border: 1px solid rgb(98, 98, 98);
+        border-radius: 50px;
+    }
+
+    .hero__link:hover {
+        background-color: #333333;
+    }
+}
+
+@media (min-width:320px) {
+    .hero__heading {
+        font-size: 20px;
+    }
+
+    #hero__search {
+        width: 300px;
+        height: 80px;
+    }
+}
+
+@media (min-width:720px) {
+    .hero__heading {
+        font-size: 30px;
+    }
+
+    #hero__search {
+        width: 400px;
+    }
+}
+
+@media (min-width:1024px) {
+    .hero__heading {
+        font-size: 40px;
+    }
+
+    #hero__search {
+        width: 700px;
+        height: 120px;
+    }
+}
+
+/* GPT New Featurs */
+
+.gpt-new-featurs {
+    padding: 0 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+    height: auto;
+
+    .new-gpt__card {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .new-gpt__card--img {
+        width: 100%;
+        object-fit: cover;
+        border-radius: 7px;
+    }
+
+    .new-gpt__img--discription {
+        text-decoration: none;
+        color: white;
+    }
+
+    .new-gpt__product--link {
+        text-decoration: none;
+        color: white;
+
+        span {
+            color: gray;
+        }
+    }
+
+    .scroll-area__container {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .scroll-area__card {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .scroll-area__card--img {
+        width: 100%;
+        border-radius: 7px;
+    }
+
+    .scroll-area__card--discription {
+        text-decoration: none;
+        color: white;
+    }
+
+    .scroll-area__card--read {
+        text-decoration: none;
+        color: white;
+
+        span {
+            color: gray;
+        }
+    }
+}
+
+@media (min-width:720px) {
+    .gpt-new-featurs .scroll-area__container {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .gpt-new-featurs .new-gpt__img--discription {
+        font-size: 25px;
+    }
+}
+
+@media (min-width:1024px) {
+    .gpt-new-featurs {
+        flex-direction: row;
+        height: 100vh;
+    }
+
+    .scroll-area {
+        overflow-y: scroll;
+        scrollbar-width: none;
+    }
+
+    .gpt-new-featurs .scroll-area__container {
+        flex-direction: column;
+    }
+
+    .gpt-new-featurs .new-gpt__img--discription {
+        font-size: 40px;
+    }
+}
+
+/* Recent News */
+
+.recent-news {
+    padding: 100px 50px;
+
+    .recent-news__heading--container {
+        display: flex;
+        justify-content: space-between;
+        padding-bottom: 50px;
+    }
+
+    .recent-news__heading {
+        color: white;
+    }
+
+    .recent-news__link--view-all {
+        text-decoration: none;
+        color: gray;
+    }
+
+    .recent-news__link--view-all:hover {
+        color: white;
+    }
+
+    .recent-news__card--container {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .recent-news__card {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .recent-news__card--img {
+        width: 100px;
+        height: 100px;
+        border-radius: 7px;
+    }
+
+    .recent-news__link--container {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .recent-news__img--link {
+        text-decoration: none;
+        color: white;
+    }
+
+    .recent-news__img--date {
+        text-decoration: none;
+        color: white;
+
+        span {
+            color: gray;
+        }
+    }
+}
+
+@media (min-width:720px) {
+    .recent-news .recent-news__card--img {
+        width: 200px;
+        height: 200px;
+    }
+}
+
+@media (min-width:1024px) {
+    .recent-news .recent-news__card--container {
+        flex-direction: row;
+        flex-wrap: wrap;
+
+    }
+
+    .recent-news .recent-news__card {
+        width: calc(50% - 20px);
+    }
+}
+
+/* Stories */
+
+.stories {
+    padding: 0 50px 100px;
+
+    .stories__heading--container {
+        display: flex;
+        justify-content: space-between;
+        padding-bottom: 50px;
+    }
+
+    .stories__heading {
+        color: white;
+    }
+
+    .stories__link--view-all {
+        text-decoration: none;
+        color: gray;
+    }
+
+    .stories__link--view-all:hover {
+        color: white;
+    }
+
+    .stories__card--container {
+        overflow-x: scroll;
+        scrollbar-width: none;
+    }
+
+    .stories__card--flex {
+        display: flex;
+        gap: 20px;
+    }
+
+    .stories__card {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        flex: 1;
+    }
+
+    .stories__card--img {
+        width: 200px;
+        height: 200px;
+        border-radius: 7px;
+    }
+
+    .stories__card--link {
+        text-decoration: none;
+        color: white;
+    }
+
+    .stories__card--date {
+        text-decoration: none;
+        color: gray;
+
+        span {
+            color: white;
+        }
+    }
+}
+
+@media (min-width:720px) {
+    .stories .stories__card--img {
+        width: 300px;
+        height: 300px;
+    }
+}
+
+@media (min-width:1024px) {
+    .stories .stories__card {
+        width: calc(100%/3);
+        height: 100%;
+    }
+
+    .stories .stories__card--flex {
+        width: 100%;
+    }
+
+    .stories .stories__card--img {
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+    }
+
+    .stories .stories__card--container {
+        overflow-x: hidden;
+    }
+}
+
+
+/* Latest Research */
+
+.latest-research {
+    padding: 0 50px 100px;
+
+    .latest-research__heading--container {
+        display: flex;
+        justify-content: space-between;
+        padding-bottom: 50px;
+    }
+
+    .latest-research__heading {
+        color: white;
+    }
+
+    .latest-research__link--view-all {
+        text-decoration: none;
+        color: gray;
+    }
+
+    .latest-research__link--view-all:hover {
+        color: white;
+    }
+
+    .latest-research__card--container {
+        overflow-x: scroll;
+        scrollbar-width: none;
+    }
+
+    .latest-research__card--flex {
+        display: flex;
+        gap: 20px;
+    }
+
+    .latest-research__card {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        flex: 1;
+    }
+
+    .latest-research__card--img {
+        width: 200px;
+        height: 200px;
+        border-radius: 7px;
+    }
+
+    .latest-research__card--link {
+        text-decoration: none;
+        color: white;
+    }
+
+    .latest-research__card--date {
+        text-decoration: none;
+        color: gray;
+
+        span {
+            color: white;
+        }
+    }
+}
+
+@media (min-width:720px) {
+    .latest-research .latest-research__card--img {
+        width: 300px;
+        height: 300px;
+    }
+}
+
+@media (min-width:1024px) {
+    .latest-research .latest-research__card {
+        width: calc(100%/3);
+        height: 100%;
+    }
+
+    .latest-research .latest-research__card--flex {
+        width: 100%;
+    }
+
+    .latest-research .latest-research__card--img {
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+    }
+
+    .latest-research .latest-research__card--container {
+        overflow-x: hidden;
+    }
+}
+
+/* OpenAI For Business */
+
+.openai-for-business {
+    padding: 0 50px 100px;
+
+    .openai-for-business__heading--container {
+        display: flex;
+        justify-content: space-between;
+        padding-bottom: 50px;
+    }
+
+    .openai-for-business__heading {
+        color: white;
+    }
+
+    .openai-for-business__link--view-all {
+        text-decoration: none;
+        color: gray;
+    }
+
+    .openai-for-business__link--view-all:hover {
+        color: white;
+    }
+
+    .openai-for-business__card--container {
+        overflow-x: scroll;
+        scrollbar-width: none;
+    }
+
+    .openai-for-business__card--flex {
+        display: flex;
+        gap: 20px;
+    }
+
+    .openai-for-business__card {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        flex: 1;
+    }
+
+    .openai-for-business__card--img {
+        width: 200px;
+        height: 200px;
+        border-radius: 7px;
+    }
+
+    .openai-for-business__card--link {
+        text-decoration: none;
+        color: white;
+    }
+
+    .openai-for-business__card--date {
+        text-decoration: none;
+        color: gray;
+
+        span {
+            color: white;
+        }
+    }
+}
+
+@media (min-width:720px) {
+    .openai-for-business .openai-for-business__card--img {
+        width: 300px;
+        height: 300px;
+    }
+}
+
+@media (min-width:1024px) {
+    .openai-for-business .openai-for-business__card {
+        width: calc(100%/3);
+        height: 100%;
+    }
+
+    .openai-for-business .openai-for-business__card--flex {
+        width: 100%;
+    }
+
+    .openai-for-business .openai-for-business__card--img {
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+    }
+
+    .openai-for-business .openai-for-business__card--containers {
+        overflow-x: hidden;
+    }
+}
+
+/* Download ChatGPT */
+
+.download__link--container {
+    padding: 100px 50px;
+
+    .download__link--bg {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+
+        background-color: #1F1F1F;
+        border-radius: 7px;
+        height: 350px;
+        width: 100%;
+    }
+
+    .download__link--heading {
+        color: white;
+    }
+
+    .download__link {
+        text-decoration: none;
+        color: white;
+        padding: 8px 15px;
+        background-color: #4C4C4C;
+        border-radius: 40px;
+    }
+
+    .download__link:hover {
+        background-color: #4c4c4cc2;
+    }
+}
+
+@media (min-width:320px){
+    .download__link--container .download__link--heading{
+        font-size: 20px;
+    }
+}
+
+@media (min-width:720px){
+    .download__link--container .download__link--heading{
+        font-size: 30px;
+    }
+}
+
+@media (min-width:1024px){
+    .download__link--container .download__link--heading{
+        font-size: 40px;
+    }
+}
